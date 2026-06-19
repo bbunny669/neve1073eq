@@ -1,0 +1,5 @@
+# Hashes of file build rules.
+da4f89e1702ef3fbbc3d78ecad2967af Neve1073EQ_artefacts/JuceLibraryCode/JuceHeader.h
+c63ef85afd4088a1ebe891f8876f378a Neve1073EQ_artefacts/JuceLibraryCode/Neve1073EQ_AU/PkgInfo
+6e8745e8d84dd90a3fbd1dfa6ba567f2 Neve1073EQ_artefacts/JuceLibraryCode/Neve1073EQ_Standalone/PkgInfo
+a78f430520da6f4e4fce9babbc78d262 Neve1073EQ_artefacts/JuceLibraryCode/Neve1073EQ_VST3/PkgInfo
